@@ -2,8 +2,8 @@ import "dotenv/config";
 import hardhatToolboxMochaEthersPlugin from "@nomicfoundation/hardhat-toolbox-mocha-ethers";
 import { defineConfig } from "hardhat/config";
 
-// 从 .env 读取（dotenv/config 已在顶部加载）
-const SEPOLIA_RPC_URL     = process.env.SEPOLIA_RPC_URL     ?? "https://rpc.sepolia.org";
+// 从 .env 读取
+const SEPOLIA_RPC_URL     = process.env.SEPOLIA_RPC_URL     ?? "";
 const SEPOLIA_PRIVATE_KEY = process.env.SEPOLIA_PRIVATE_KEY ?? "";
 
 export default defineConfig({

@@ -165,7 +165,7 @@ contract NFTAuction is Initializable, ReentrancyGuard {
     }
 
 
-    // 将当前最高出价（ETH）转为 USD（使用 Chainlink）
+    // 使用 Chainlink，将当前最高出价（ETH）转为 USD
     function getBidInUsd(uint256 auctionId) external view returns (int256) {
         Auction storage a = auctions[auctionId];
         require(ethUsdPriceFeed != address(0), "Price feed not set");
